@@ -20,6 +20,13 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PowerBI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
+- Projects:
+CDC Dashboard with AI chatbot: I built a makeshift app for the CDC to use including a chatbot and important charts to understand comprehensive data.
+**Skills:** Python · Google Colab
+
+Dashboard/App for USDA User Profiling and Bot Detection: Created an app to help the USDA better understand consumer trends on their website. I also tracked bot traffic to know where it is coming from and how to know if it is a bot. 
+**Skills:** Streamlit · Claude Code
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/matthewnolanpurdue" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="matthewnolanpurdue" height="30" width="40" /></a>
