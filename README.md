@@ -20,10 +20,10 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PowerBI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
-- Projects:
+- Project 1:
 CDC Dashboard with AI chatbot: I built a makeshift app for the CDC to use including a chatbot and important charts to understand comprehensive data.
 **Skills:** Python · Google Colab
-- Dashboard/App for USDA User Profiling and Bot Detection: Created an app to help the USDA better understand consumer trends on their website. I also tracked bot traffic to know where it is coming from and how to know if it is a bot. 
+- Project 2: Dashboard/App for USDA User Profiling and Bot Detection: Created an app to help the USDA better understand consumer trends on their website. I also tracked bot traffic to know where it is coming from and how to know if it is a bot. 
 **Skills:** Streamlit · Claude Code
 
 <h3 align="left">Connect with me:</h3>
