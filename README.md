@@ -9,6 +9,17 @@
 
 - 📫 How to reach me **nolan80@purdue.edu**
 
+- About Me: I am currently a senior at Purdue University studying Integrated Business & Engineering with a certificate in Entrepreneurship. I am interested in sports, history/geography, and technology/AI and how I can better enhance my life using those tools. To deepen this knowledge, I picked up a concentration in AI to help me thrive in a workforce tailored towards technology and efficiency. I bring strong communication, attention to detail, and organization to any situation.
+
+- Education Table:
+| B.S. Integrated Business & Engineering | Purdue University | 2026 |
+| Certification: Entrepreneurship & Innovation | Purdue University | 2026 |
+| Concentration: AI for Business | Purdue University | 2026 |
+
+- Skills / Tech Stack:
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PowerBI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/matthewnolanpurdue" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="matthewnolanpurdue" height="30" width="40" /></a>
