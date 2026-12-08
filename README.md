@@ -7,7 +7,7 @@
 
 - 💬 Ask me about **Streamlit, Plotly, Google Colab**
 
-- 📫 How to reach me **mattnolan3307@gmail.com**
+- 📫 How to reach me **nolan80@purdue.edu**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
